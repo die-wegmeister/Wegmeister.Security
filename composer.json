@@ -6,8 +6,8 @@
         "GPL-3.0-or-later"
     ],
     "require": {
-        "neos/flow": "~8.3",
-        "jvmtech/neos-hardening": "^1.0",
+        "neos/flow": "~8.3 || ^9.1",
+        "jvmtech/neos-hardening": "^1.0 || ^2.0",
         "sandstorm/neostwofactorauthentication": "^4.0"
     },
     "autoload": {
